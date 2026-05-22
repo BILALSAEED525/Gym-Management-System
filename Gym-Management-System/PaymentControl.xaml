@@ -1,0 +1,31 @@
+﻿<UserControl x:Class="Gym_Management_System.PaymentControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <Label Content="RECORD NEW PAYMENT" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,0"/>
+
+        <Label Content="Username:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,50,0,0" Width="100"/>
+        <TextBox Name="txtUsername" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="110,54,0,0" Width="200" Height="22"/>
+
+        <Label Content="Subscription:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,90,0,0" Width="100"/>
+        <ComboBox Name="cmbSubscription" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="110,94,0,0" Width="200" Height="22">
+            <ComboBoxItem Content="1 Month"/>
+            <ComboBoxItem Content="3 Months"/>
+            <ComboBoxItem Content="6 Months"/>
+            <ComboBoxItem Content="1 Year"/>
+        </ComboBox>
+
+        <Button Content="Receive Payment" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="110,140,0,0" Width="200" Height="30" Background="LightGreen" Click="ReceivePaymentButton_Click"/>
+
+
+        <Label Content="MEMBER STATUS &amp; HISTORY" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,190,0,0"/>
+
+       
+        <DataGrid Name="dgPaymentHistory" Margin="10,220,10,10" Background="LightGray" >
+        </DataGrid>
+    </Grid>
+</UserControl>
