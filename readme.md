@@ -8,7 +8,7 @@ A desktop application built with **WPF (.NET)** and **MySQL** for managing gym m
 
 | Home                           | Member Management                  |
 | ------------------------------ | ---------------------------------- |
-| ![Home](screenshots/Home.JPEG) | ![Member](screenshots/Member.jpeg) |
+| ![Home](screenshots/Home.jpeg) | ![Member](screenshots/Member.jpeg) |
 
 | Trainer Management                   | Payment History                         |
 | ------------------------------------ | --------------------------------------- |
